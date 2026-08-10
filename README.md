@@ -1,5 +1,5 @@
 # Overview
-This repository is a recreation of the classic Bomberman game developed as part of the IS1500 Computer Organization and Components course at KTH Royal Institute of Technology. It is built for the DE10-Lite FPGA board using a 32-bit RISC-V architecture
+This repository is a recreation of the classic Bomberman game developed as part of the IS1500 Computer Organization and Components course at KTH Royal Institute of Technology. It is built for the DE10-Lite FPGA board using a 32-bit RISC-V architecture.
 
 The project was awarded "Best Project" in the course.
 
