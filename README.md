@@ -3,10 +3,6 @@ This repository is a recreation of the classic Bomberman game developed as part 
 
 The project was awarded "Best Project" in the course.
 
-# Screenshot
-
-<img width="1278" height="956" alt="bomberman_image1" src="https://github.com/user-attachments/assets/57cfcc00-1794-4abe-b042-111c4348c63f" />
-
 # How to run
 1) git clone https://github.com/YayL/Bomberman.git
 2) cd Bomberman
@@ -16,3 +12,6 @@ The project was awarded "Best Project" in the course.
 # Build
 - First time and new files: `make cbuild`
 - Otherwise: `make`
+
+# Screenshot
+<img width="1278" height="956" alt="bomberman_image1" src="https://github.com/user-attachments/assets/57cfcc00-1794-4abe-b042-111c4348c63f" />
