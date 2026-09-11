@@ -4,7 +4,7 @@ This repository is a recreation of the classic Bomberman game developed as part 
 The project was awarded "Best Project" in the course.
 
 # How to run
-1) git clone https://github.com/YayL/Bomberman.git
+1) git clone https://github.com/axel-lindberg/Bomberman
 2) cd Bomberman
 3) make cbuild
 4) Upload build/bomberman.bin to your DE10-Lite Board
